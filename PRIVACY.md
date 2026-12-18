@@ -1,6 +1,6 @@
 # Clear to Start: privacy policy
 
-Last updated: December 16, 2026
+Last updated: December 19, 2026
 
 **In short:** the app runs on Atlassian's servers. It doesn't send your jobs to any other company, and it has no ads, tracking or cookies of its own.
 
@@ -14,9 +14,10 @@ It uses these to check for clashes and show the result. It keeps no copy of them
 ## What the app stores
 
 - On each job, inside your own Jira site: the details you confirm or that Rovo suggests. These are the area, equipment, type of work, times, whether the work is paused, a short note, and Rovo's one-sentence reason. Please don't put personal details in the note.
-- In Atlassian's app storage: the ID numbers of recently changed jobs, for one hour, so that checks are up to date.
+- In Atlassian's app storage: the site map a project admin sets up. That is the names of the site, its areas and its machines, and the machine tags. A project admin can change it at any time.
+- Also in Atlassian's app storage: the ID numbers of recently changed jobs, for one hour, so that checks are up to date.
 
-The app stores no names, email addresses or account IDs of its own.
+The app stores no people's names, email addresses or account IDs. Please don't put a person's name in the site map.
 
 ## Rovo
 
